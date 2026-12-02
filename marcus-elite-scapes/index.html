@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marcus Elite Scapes | Landscaping & Snow Removal in Castle Rock, CO</title>
+<meta name="description" content="Marcus Elite Scapes LLC provides landscaping, lawn care, hardscaping and snow removal in Castle Rock, CO and nearby Douglas County communities. Request a free quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#1f5f3b; --green-dark:#143f27; --green-light:#e8f2ec;
+    --gold:#c9a227; --ink:#17201b; --muted:#56645b; --bg:#ffffff; --soft:#f6f8f6;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  .demo-bar{background:var(--gold);color:#1b1500;text-align:center;font-size:13px;font-weight:600;padding:6px 16px}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #e5ebe7}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.3px}
+  .logo-mark{width:38px;height:38px;border-radius:10px;background:var(--green);display:grid;place-items:center}
+  .logo small{display:block;font-size:11px;font-weight:600;color:var(--muted);letter-spacing:.8px;text-transform:uppercase}
+  .nav-links{display:flex;gap:26px;font-weight:500;font-size:15px}
+  .nav-links a:hover{color:var(--green)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:10px;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:transform .15s, background .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--green);color:#fff}
+  .btn-primary:hover{background:var(--green-dark)}
+  .btn-gold{background:var(--gold);color:#1b1500}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+
+  .hero{position:relative;color:#fff;padding:96px 0 110px;overflow:hidden;
+    background:
+      radial-gradient(1200px 500px at 80% -10%, rgba(201,162,39,.25), transparent 60%),
+      linear-gradient(135deg,#143f27 0%,#1f5f3b 55%,#2d7a4f 100%)}
+  .hero svg.mountains{position:absolute;bottom:0;left:0;width:100%;height:auto;opacity:.18}
+  .hero .wrap{position:relative}
+  .eyebrow{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:22px}
+  .hero h1{font-size:clamp(34px,5.5vw,58px);line-height:1.08;letter-spacing:-1.2px;max-width:760px;font-weight:800}
+  .hero h1 span{color:var(--gold)}
+  .hero p{font-size:clamp(16px,2vw,19px);max-width:600px;margin:20px 0 32px;color:#dbe8df}
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+  .trust{display:flex;flex-wrap:wrap;gap:22px;margin-top:40px;font-size:14px;color:#cfe0d5;font-weight:500}
+  .trust div{display:flex;align-items:center;gap:8px}
+
+  section{padding:84px 0}
+  .section-head{text-align:center;max-width:640px;margin:0 auto 48px}
+  .kicker{color:var(--green);font-weight:700;font-size:13px;letter-spacing:1.4px;text-transform:uppercase}
+  h2{font-size:clamp(28px,3.6vw,40px);letter-spacing:-.8px;line-height:1.15;margin:8px 0 12px}
+  .section-head p{color:var(--muted)}
+
+  .grid{display:grid;gap:20px}
+  .services{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:#fff;border:1px solid #e3eae5;border-radius:var(--radius);padding:28px;transition:box-shadow .2s, transform .2s}
+  .card:hover{box-shadow:0 14px 34px rgba(20,63,39,.10);transform:translateY(-3px)}
+  .icon{width:50px;height:50px;border-radius:12px;background:var(--green-light);display:grid;place-items:center;margin-bottom:16px}
+  .card h3{font-size:19px;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+
+  .seasons{background:var(--soft)}
+  .season-grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .season{border-radius:var(--radius);padding:26px;color:#fff;min-height:190px;display:flex;flex-direction:column;justify-content:flex-end}
+  .season h3{font-size:20px;margin-bottom:6px}
+  .season p{font-size:14px;opacity:.92}
+  .s1{background:linear-gradient(160deg,#6ba368,#2d7a4f)}
+  .s2{background:linear-gradient(160deg,#3f8f5a,#1f5f3b)}
+  .s3{background:linear-gradient(160deg,#c98a2b,#8a4f1c)}
+  .s4{background:linear-gradient(160deg,#6f8fb3,#2f4a6b)}
+
+  .why{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .why-item{display:flex;gap:14px}
+  .check{flex:0 0 32px;height:32px;border-radius:50%;background:var(--green);display:grid;place-items:center}
+  .why-item h4{font-size:17px;margin-bottom:4px}
+  .why-item p{color:var(--muted);font-size:15px}
+
+  .gallery{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .ph{aspect-ratio:4/3;border-radius:var(--radius);background:repeating-linear-gradient(45deg,#e8f2ec,#e8f2ec 12px,#dfece4 12px,#dfece4 24px);display:grid;place-items:center;color:var(--green);font-weight:600;font-size:14px;text-align:center;padding:12px;border:2px dashed #b9d3c3}
+
+  .areas{background:var(--green-dark);color:#fff}
+  .areas .kicker{color:var(--gold)}
+  .areas .section-head p{color:#cfe0d5}
+  .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+  .chip{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);padding:9px 18px;border-radius:999px;font-weight:500}
+
+  .quote-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
+  .quote-info p{color:var(--muted);margin-bottom:22px}
+  .contact-line{display:flex;align-items:center;gap:12px;margin-bottom:14px;font-weight:600}
+  .contact-line .icon{margin:0;width:42px;height:42px}
+  form{background:#fff;border:1px solid #e3eae5;border-radius:18px;padding:30px;box-shadow:0 18px 40px rgba(20,63,39,.08)}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+  input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid #d6e0da;border-radius:10px;font:inherit;font-size:15px;margin-bottom:16px;background:#fff;color:var(--ink)}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--green)}
+  textarea{min-height:110px;resize:vertical}
+  form .btn{width:100%;padding:15px}
+  .form-note{font-size:12px;color:var(--muted);text-align:center;margin-top:10px}
+
+  footer{background:#0f2a1b;color:#a9bfb1;padding:40px 0;font-size:14px}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+  footer strong{color:#fff}
+
+  .mobile-call{display:none}
+  @media (max-width:820px){
+    .nav-links{display:none}
+    .nav{height:60px}
+    .logo{font-size:16px;gap:8px}
+    .logo small{font-size:9.5px}
+    .logo-mark{width:32px;height:32px}
+    header .btn{padding:9px 14px;font-size:14px;white-space:nowrap}
+    .demo-bar{font-size:11.5px}
+    .quote-wrap{grid-template-columns:1fr}
+    .row{grid-template-columns:1fr}
+    section{padding:64px 0}
+    .hero{padding:70px 0 90px}
+    .mobile-call{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    footer{padding-bottom:90px}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Sample website concept prepared for Marcus Elite Scapes LLC · Not yet live</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">
+      <span class="logo-mark">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="M12 12C12 7 8 4 3 4c0 5 4 8 9 8z"/><path d="M12 12c0-4 3-7 8-7 0 4-3 7-8 7z"/></svg>
+      </span>
+      <span>Marcus Elite Scapes<small>Castle Rock, Colorado</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#seasons">Year-Round</a>
+      <a href="#work">Our Work</a>
+      <a href="#areas">Service Areas</a>
+    </nav>
+    <a href="#quote" class="btn btn-primary">Free Quote</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <svg class="mountains" viewBox="0 0 1440 260" preserveAspectRatio="none"><path fill="#fff" d="M0 260 L180 120 L300 190 L470 60 L640 200 L780 110 L930 210 L1100 80 L1260 180 L1440 100 L1440 260 Z"/></svg>
+    <div class="wrap">
+      <span class="eyebrow">Locally owned · Serving Castle Rock & Douglas County</span>
+      <h1>Landscaping that makes your home the <span>best on the block.</span></h1>
+      <p>From weekly lawn care and fresh sod to patios, rock beds and snow removal, Marcus Elite Scapes keeps your property looking sharp in every Colorado season.</p>
+      <div class="hero-ctas">
+        <a href="#quote" class="btn btn-gold">Get a Free Quote</a>
+        <a href="tel:+10000000000" class="btn btn-ghost">Call or Text Us</a>
+      </div>
+      <div class="trust">
+        <div>✓ Locally owned & operated</div>
+        <div>✓ Free on-site estimates</div>
+        <div>✓ Residential & commercial</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">What We Do</div>
+        <h2>Full-service landscaping, done right</h2>
+        <p>One local crew for everything outside your home, so you never have to juggle contractors.</p>
+      </div>
+      <div class="grid services">
+        <div class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1f5f3b" stroke-width="2" stroke-linecap="round"><path d="M3 20h18"/><path d="M5 20v-4m3 4v-6m3 6v-4m3 4v-7m3 7v-5m3 5v-3"/></svg></div>
+          <h3>Lawn Care & Mowing</h3>
+          <p>Weekly or bi-weekly mowing, edging, trimming, aeration and fertilization to keep your grass thick and green.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1f5f3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V12"/><path d="M12 12C12 7 8 4 3 4c0 5 4 8 9 8z"/><path d="M12 12c0-4 3-7 8-7 0 4-3 7-8 7z"/></svg></div>
+          <h3>Landscape Design & Install</h3>
+          <p>New sod, plantings, mulch and rock beds, and xeriscaping built for Colorado's climate.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1f5f3b" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></div>
+          <h3>Hardscaping</h3>
+          <p>Paver patios, walkways, retaining walls and fire pits that add living space and value to your home.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1f5f3b" stroke-width="2" stroke-linecap="round"><path d="M12 2c-3 4-5 7-5 10a5 5 0 0 0 10 0c0-3-2-6-5-10z"/></svg></div>
+          <h3>Sprinklers & Irrigation</h3>
+          <p>Spring start-ups, fall blowouts, repairs and efficient drip systems that save water.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1f5f3b" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5L5 19"/></svg></div>
+          <h3>Snow Removal</h3>
+          <p>Reliable driveway, sidewalk and lot clearing all winter long, for homes and businesses.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1f5f3b" stroke-width="2" stroke-linecap="round"><path d="M4 20c4-1 6-5 7-9"/><path d="M11 11c2-5 6-7 9-7-1 4-3 8-9 7z"/></svg></div>
+          <h3>Seasonal Cleanups</h3>
+          <p>Spring and fall cleanups, leaf removal, pruning and bed prep so your yard is ready for the season.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="seasons" class="seasons">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Year-Round Care</div>
+        <h2>One crew for all four seasons</h2>
+        <p>Colorado weather changes fast. We plan your property's care around it.</p>
+      </div>
+      <div class="grid season-grid">
+        <div class="season s1"><h3>Spring</h3><p>Cleanups, aeration, sprinkler start-ups and new plantings.</p></div>
+        <div class="season s2"><h3>Summer</h3><p>Mowing, trimming, patios and landscape installs.</p></div>
+        <div class="season s3"><h3>Fall</h3><p>Leaf removal, winterizing and sprinkler blowouts.</p></div>
+        <div class="season s4"><h3>Winter</h3><p>Snow plowing, shoveling and ice control.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Why Marcus Elite Scapes</div>
+        <h2>Local, reliable, and proud of our work</h2>
+      </div>
+      <div class="grid why">
+        <div class="why-item"><div class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg></div><div><h4>We show up</h4><p>Clear scheduling, on-time crews, and quick replies by call or text.</p></div></div>
+        <div class="why-item"><div class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg></div><div><h4>Honest pricing</h4><p>Free written estimates with no surprise charges.</p></div></div>
+        <div class="why-item"><div class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg></div><div><h4>Built for Colorado</h4><p>We know the clay soil, the dry summers and the spring snowstorms.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="seasons">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Our Work</div>
+        <h2>Recent projects</h2>
+        <p>Before-and-after photos of real jobs go here.</p>
+      </div>
+      <div class="grid gallery">
+        <div class="ph">Your project photo<br>(patio / hardscape)</div>
+        <div class="ph">Your project photo<br>(lawn / sod)</div>
+        <div class="ph">Your project photo<br>(rock beds / xeriscape)</div>
+        <div class="ph">Your project photo<br>(snow removal)</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas" class="areas">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Service Areas</div>
+        <h2>Proudly serving Douglas County</h2>
+        <p>Based in Castle Rock and serving homes and businesses throughout the south metro.</p>
+      </div>
+      <div class="chips">
+        <span class="chip">Castle Rock</span><span class="chip">The Meadows</span><span class="chip">Crystal Valley</span>
+        <span class="chip">Castle Pines</span><span class="chip">Parker</span><span class="chip">Franktown</span>
+        <span class="chip">Larkspur</span><span class="chip">Sedalia</span><span class="chip">Lone Tree</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote">
+    <div class="wrap quote-wrap">
+      <div class="quote-info">
+        <div class="kicker">Free Estimate</div>
+        <h2>Tell us about your project</h2>
+        <p>Fill out the form and we'll get back to you within one business day with a free quote. Out on a job? We'll text you back.</p>
+        <div class="contact-line"><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f5f3b" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>(303) 000-0000 · Call or text</div>
+        <div class="contact-line"><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f5f3b" stroke-width="2"><path d="M12 22s-8-6-8-12a8 8 0 0 1 16 0c0 6-8 12-8 12z"/><circle cx="12" cy="10" r="3"/></svg></span>Castle Rock, CO</div>
+        <div class="contact-line"><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1f5f3b" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>Mon to Sat · 7am to 6pm</div>
+      </div>
+      <form name="quote" method="POST" data-netlify="true" onsubmit="if(!this.hasAttribute('data-live')){event.preventDefault();alert('This is a sample site, so the form is not connected yet. Once the site is live, requests go straight to your phone and email.');}">
+        <input type="hidden" name="form-name" value="quote">
+        <div class="row">
+          <div><label for="n">Name</label><input id="n" name="name" required placeholder="Jane Smith"></div>
+          <div><label for="p">Phone</label><input id="p" name="phone" type="tel" required placeholder="(303) 555-0123"></div>
+        </div>
+        <label for="e">Email</label><input id="e" name="email" type="email" placeholder="you@email.com">
+        <label for="a">Property address</label><input id="a" name="address" placeholder="Street, Castle Rock, CO">
+        <label for="s">Service needed</label>
+        <select id="s" name="service">
+          <option>Lawn care & mowing</option><option>Landscape design & install</option><option>Hardscaping / patio</option>
+          <option>Sprinklers & irrigation</option><option>Snow removal</option><option>Seasonal cleanup</option><option>Something else</option>
+        </select>
+        <label for="m">Project details</label><textarea id="m" name="message" placeholder="Tell us what you have in mind..."></textarea>
+        <button class="btn btn-primary" type="submit">Request My Free Quote</button>
+        <div class="form-note">No obligation. We usually reply the same day.</div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>Marcus Elite Scapes LLC</strong> · Landscaping & Snow Removal · Castle Rock, CO</div>
+    <div>© 2026 Marcus Elite Scapes LLC</div>
+  </div>
+</footer>
+
+<a href="tel:+10000000000" class="btn btn-gold mobile-call">📞 Call or Text for a Free Quote</a>
+
+</body>
+</html>
